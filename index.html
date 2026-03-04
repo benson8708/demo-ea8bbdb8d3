@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WiseGuys Pro-Wash | Plumbing in Atlanta, GA</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html,body{overflow-x:hidden;max-width:100%;scroll-behavior:smooth}
+body{font-family:'Inter',sans-serif;color:#f8fafc;background:#0f172a}
+a{text-decoration:none;color:inherit}
+nav{position:fixed;top:0;left:0;right:0;z-index:1000;padding:0 5%;height:68px;display:flex;align-items:center;justify-content:space-between;background:rgba(15,23,42,0.95);backdrop-filter:blur(12px);border-bottom:1px solid rgba(56,189,248,0.15)}
+.nav-logo{font-family:'Bebas Neue',sans-serif;font-size:1.4rem;letter-spacing:.05em;color:#38bdf8}
+.nav-cta{font-weight:700;font-size:.9rem;background:#38bdf8;color:#0f172a;padding:10px 22px;border-radius:6px;transition:opacity .2s}
+.nav-cta:hover{opacity:.85}
+.hero{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:100px 5% 80px;background:linear-gradient(rgba(15,23,42,0.78),rgba(15,23,42,0.88)), url('https://ikvwrktzczkdhurpdsrp.supabase.co/storage/v1/object/public/demo-assets/ea8bbdb8-d3ac-4bce-abbf-00fec91460d5/hero.jpg') center/cover no-repeat;position:relative}
+.hero-badge{display:inline-block;background:rgba(56,189,248,0.15);border:1px solid rgba(56,189,248,0.4);color:#38bdf8;font-size:.75rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;padding:6px 18px;border-radius:50px;margin-bottom:20px}
+.hero h1{font-family:'Bebas Neue',sans-serif;font-size:clamp(3rem,9vw,6.5rem);line-height:1.05;color:#fff;letter-spacing:.02em;margin-bottom:16px;text-shadow:0 4px 32px rgba(0,0,0,.5)}
+.hero-sub{font-size:clamp(1rem,2.5vw,1.2rem);color:rgba(255,255,255,.8);margin-bottom:40px;max-width:580px}
+.hero-btns{display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
+.btn-white{display:inline-block;background:#38bdf8;color:#0f172a;font-weight:700;font-size:1rem;padding:16px 32px;border-radius:8px;box-shadow:0 8px 30px rgba(56,189,248,.35);transition:transform .2s,box-shadow .2s}
+.btn-white:hover{transform:translateY(-2px);box-shadow:0 14px 40px rgba(56,189,248,.45)}
+.btn-outline{display:inline-block;background:transparent;color:#fff;font-weight:700;font-size:1rem;padding:14px 32px;border-radius:8px;border:2px solid rgba(255,255,255,.5);transition:background .2s}
+.btn-outline:hover{background:rgba(255,255,255,.1)}
+.trust-bar{background:#1e293b;border-top:1px solid rgba(56,189,248,.15);border-bottom:1px solid rgba(56,189,248,.15);padding:18px 5%;display:flex;justify-content:center;gap:24px;flex-wrap:wrap}
+.trust-item{font-size:.85rem;font-weight:600;color:rgba(248,250,252,.85);display:flex;align-items:center;gap:7px}
+section{padding:80px 5%}
+.container{max-width:1100px;margin:0 auto}
+.eyebrow{font-size:.72rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#38bdf8;margin-bottom:10px}
+.section-title{font-family:'Bebas Neue',sans-serif;font-size:clamp(2rem,4vw,3.2rem);letter-spacing:.03em;margin-bottom:14px;color:#f8fafc}
+.section-sub{font-size:1rem;color:#94a3b8;margin-bottom:44px;max-width:540px}
+.services-section{background:#0f172a}
+.svc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px}
+.svc-card{background:#1e293b;border-radius:12px;padding:26px 22px;border-top:3px solid #38bdf8;transition:transform .2s,box-shadow .2s}
+.svc-card:hover{transform:translateY(-4px);box-shadow:0 12px 32px rgba(56,189,248,.15)}
+.svc-icon{font-size:2.2rem;margin-bottom:12px}
+.svc-card h3{font-family:'Bebas Neue',sans-serif;font-size:1.2rem;letter-spacing:.03em;color:#38bdf8;margin-bottom:6px}
+.svc-card p{font-size:.84rem;color:#94a3b8;line-height:1.6}
+.about-section{background:#1e293b}
+.about-grid{display:grid;grid-template-columns:1fr 2fr;gap:56px;align-items:center}
+.stats-col{display:flex;flex-direction:column;gap:20px}
+.stat-box{background:#0f172a;border-radius:12px;padding:26px 20px;border-left:4px solid #38bdf8;text-align:center}
+.stat-num{font-family:'Bebas Neue',sans-serif;font-size:2.8rem;color:#38bdf8;letter-spacing:.03em}
+.stat-lbl{font-size:.75rem;color:#94a3b8;font-weight:600;text-transform:uppercase;letter-spacing:.08em}
+.about-text h2{font-family:'Bebas Neue',sans-serif;font-size:2.2rem;letter-spacing:.03em;color:#f8fafc;margin-bottom:16px}
+.about-text p{color:#cbd5e1;line-height:1.85;margin-bottom:14px;font-size:1rem}
+.check-list{list-style:none;padding:0;margin-top:16px}
+.check-list li{display:flex;align-items:center;gap:10px;color:#cbd5e1;font-weight:500;margin-bottom:9px;font-size:.95rem}
+.check-list li::before{content:"✓";color:#38bdf8;font-weight:900}
+
+.reviews-section{background:#0f172a}
+.rev-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px}
+.rev-card{background:#1e293b;border-radius:14px;padding:28px;border:1px solid rgba(56,189,248,.1)}
+.rev-stars{color:#fbbf24;font-size:1.05rem;margin-bottom:12px}
+.rev-card p{color:#cbd5e1;line-height:1.75;margin-bottom:14px;font-style:italic}
+.rev-card strong{color:#38bdf8;font-family:'Bebas Neue',sans-serif;letter-spacing:.05em}
+.cta-section{background:linear-gradient(135deg,#0284c7,#0369a1);padding:80px 5%;text-align:center}
+.cta-section h2{font-family:'Bebas Neue',sans-serif;font-size:clamp(2rem,5vw,3.8rem);letter-spacing:.03em;color:#fff;margin-bottom:14px}
+.cta-section p{color:rgba(255,255,255,.85);font-size:1.05rem;margin-bottom:36px}
+footer{background:#020617;color:rgba(248,250,252,.5);padding:44px 5% 28px;text-align:center}
+.footer-brand{font-family:'Bebas Neue',sans-serif;font-size:1.5rem;letter-spacing:.05em;color:#38bdf8;margin-bottom:10px}
+.footer-info{line-height:2.2;margin-bottom:20px;font-size:.88rem}
+.footer-bottom{font-size:.75rem;color:rgba(248,250,252,.3);border-top:1px solid rgba(248,250,252,.08);padding-top:18px}
+@media(max-width:768px){.about-grid{grid-template-columns:1fr;gap:36px}.stats-col{flex-direction:row;flex-wrap:wrap}}
+@media(max-width:600px){.hero-btns{flex-direction:column;align-items:center}.btn-white,.btn-outline{width:100%;max-width:300px;text-align:center}.trust-bar{gap:14px}}
+</style>
+</head>
+<body>
+<nav>
+  <div class="nav-logo">WiseGuys Pro-Wash</div>
+  <a href="tel:4048464758" class="nav-cta">📞 (404) 846-4758</a>
+</nav>
+<section class="hero">
+  <div class="hero-badge">Serving Atlanta, GA</div>
+  <h1>WiseGuys Pro-Wash</h1>
+  <p class="hero-sub">1 Rated Power Washers in Atlanta</p>
+  <div class="hero-btns">
+    <a href="tel:4048464758" class="btn-white">📞 Call Now: (404) 846-4758</a>
+    <a href="#services" class="btn-outline">Our Services</a>
+  </div>
+</section>
+<div class="trust-bar"><div class="trust-item">✅ Licensed & Insured</div><div class="trust-item">💰 Free Estimates</div><div class="trust-item">✅ Satisfaction Guaranteed</div></div>
+<section class="services-section" id="services">
+  <div class="container">
+    <div class="eyebrow">What We Do</div>
+    <h2 class="section-title">Our Services</h2>
+    <p class="section-sub">Professional plumbing services for Atlanta, GA homes and businesses.</p>
+    <div class="svc-grid">
+      <div class="svc-card"><div class="svc-icon">💧</div><h3>Week-By-Week Exterior Cleaning Checklist For Homeowners</h3><p>Professional, reliable week-by-week exterior cleaning checklist for homeowners services from licensed experts.</p></div><div class="svc-card"><div class="svc-icon">🔧</div><h3>RESIDENTIAL</h3><p>Professional, reliable residential services from licensed experts.</p></div><div class="svc-card"><div class="svc-icon">🚰</div><h3>Window Cleaning</h3><p>Professional, reliable window cleaning services from licensed experts.</p></div><div class="svc-card"><div class="svc-icon">🛁</div><h3>Patio Cleaning</h3><p>Professional, reliable patio cleaning services from licensed experts.</p></div><div class="svc-card"><div class="svc-icon">🌊</div><h3>Roof Washing</h3><p>Professional, reliable roof washing services from licensed experts.</p></div><div class="svc-card"><div class="svc-icon">⚡</div><h3>Concrete Cleaning</h3><p>Professional, reliable concrete cleaning services from licensed experts.</p></div>
+    </div>
+  </div>
+</section>
+<section style="background:#0f172a;padding:40px 5%;text-align:center">
+    <div style="max-width:900px;margin:0 auto">
+      <p style="font-size:.7rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#94a3b8;opacity:.7;margin-bottom:8px">Service Area</p>
+      <p style="font-size:1.05rem;font-weight:600;color:#94a3b8;line-height:1.8">Atlanta &nbsp;·&nbsp; Norcross</p>
+    </div>
+  </section>
+
+<section class="about-section" id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="stats-col">
+        <div class="stat-box"><div class="stat-num">500+</div><div class="stat-lbl">Jobs Done</div></div>
+        <div class="stat-box"><div class="stat-num">10+</div><div class="stat-lbl">Years Serving Atlanta</div></div>
+        <div class="stat-box"><div class="stat-num">5.0★</div><div class="stat-lbl">Google Rating</div></div>
+      </div>
+      <div class="about-text">
+        <div class="eyebrow">About Us</div>
+        <h2>Your Trusted Plumber in Atlanta</h2>
+        <p>Contact us today for a free estimate and to schedule an appointment with one of our cleaning professionals. Our team is committed to meeting the exterior cleaning needs at your Atlanta home with our range of pressure washing services, including roof cleaning, concrete cleaning, and soft house washing. When you choose WiseGuys Pro-Wash for residential and commercial pressure washing services in Atlanta, you’re investing in the best for your home or business property. Your pressure washing results will stand apart from the rest with our superior quality at a fair price. We will also provide you </p>
+        <ul class="check-list">
+          <li>Licensed & Insured</li><li>Free Estimates</li><li>Satisfaction Guaranteed</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="reviews-section" id="reviews">
+  <div class="container">
+    <div class="eyebrow">Customer Reviews</div>
+    <h2 class="section-title">What Our Customers Say</h2>
+    <div class="rev-grid">
+      <div class="rev-card"><div class="rev-stars">★★★★★</div><p>"Called on a Sunday morning with a burst pipe — at my door within the hour. Professional, fast, fair price. Won't use anyone else."</p><strong>— Jennifer M.</strong></div>
+      <div class="rev-card"><div class="rev-stars">★★★★★</div><p>"Best plumber in Atlanta. Explained everything, didn't upsell, finished ahead of schedule. Highly recommend."</p><strong>— Robert T.</strong></div>
+      <div class="rev-card"><div class="rev-stars">★★★★★</div><p>"Fixed what two other plumbers couldn't figure out. Honest, skilled, and genuinely care about doing the job right."</p><strong>— Sarah K.</strong></div>
+    </div>
+  </div>
+</section>
+<div class="cta-section" id="contact">
+  <div class="container">
+    <h2>Need a Plumber Now?</h2>
+    <p>Standing by 24/7 for Atlanta and surrounding areas. Free estimates on all jobs.</p>
+    <div class="hero-btns"><a href="tel:4048464758" class="btn-white">📞 Call (404) 846-4758</a></div>
+  </div>
+</div>
+<footer>
+  <div class="footer-brand">WiseGuys Pro-Wash</div>
+  <div class="footer-info">📍 Atlanta, GA &nbsp;|&nbsp; 📞 <a href="tel:4048464758">(404) 846-4758</a></div>
+  <div class="footer-bottom">© 2026 WiseGuys Pro-Wash. All rights reserved.<br>To unsubscribe from future emails, reply "unsubscribe" to the email that brought you here.<br><span style="opacity:.5">Demo site by Remarketize LLC · 8110 Cypress Plaza Dr STE 201, Jacksonville FL 32256</span></div>
+</footer>
+</body></html>
